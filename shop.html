@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shop</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    </head>
+    <body>
+        <div class="copyright_alert" id="copyright_alert">
+            <img src="icons/copyright.png" alt="">
+            <p>Copyright Ahren Pinto Photography</p>
+        </div>
+        <header>
+            <nav>
+                <ul>
+                    <li class="logo" id="logo"><a href="index.html">Ahren Pinto</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about_me.html">About Me</a></li>
+                    <li><a class="highlight" href="shop.html">Shop</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="menu-btn" id="menu-btn">
+                        <a href="#"><img onclick="menu_open()" src="icons/menu.png" alt="menu"></a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <div class="side-menu-container" id="side-menu-container">
+            <ul class="side-menu" id="side-menu">
+                <li onclick="menu_close()" class="close-btn">
+                    <a href="#"><img src="icons/close.png" alt="close"></a>
+                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_me.html">About Me</a></li>
+                <li><a class="highlight" href="shop.html">Shop</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <section class="shop_banner_section">
+            <div class="shop_banner_bg_img"><img src="photos/forest.jpg"></div>
+            <div class="shop_banner_content">
+                <h1>Shop</h1>
+                <h1>Lorem Ipsum Dolor</h1>
+            </div>
+            <div class="shop_banner_slider_container">
+                <div class="shop_banner_slide shop_banner_slide_1"><img src="photos/shop_banner_slide_img_1.jpg"></div>
+                <div class="shop_banner_slide shop_banner_slide_2"><img src="photos/shop_banner_slide_img_2.jpg"></div>
+                <div class="shop_banner_slide shop_banner_slide_3"><img src="photos/shop_banner_slide_img_3.jpg"></div>
+                <div class="shop_banner_slide shop_banner_slide_4"><img src="photos/shop_banner_slide_img_4.jpg"></div>
+                <div class="shop_banner_slide shop_banner_slide_5"><img src="photos/shop_banner_slide_img_5.jpg"></div>
+                <div class="shop_banner_slide shop_banner_slide_6"><img src="photos/shop_banner_slide_img_1.jpg"></div>
+            </div>
+        </section>
+        <footer>
+            <div class="footer_bg">
+                <div class="footer_bg_img"><img src="photos/footer_img_1.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_2.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_3.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_4.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_1.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_2.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_3.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_4.jpg"></div>
+            </div>
+            <div class="footer_container">
+                <form action="https://formsubmit.co/ahrenpinto128@gmail.com" method="post">
+                    <h1>MESSAGE ME</h1>
+                    <input class="name_input" type="text" placeholder="Your Name" name="name" required>
+                    <input class="mail_input" type="email" placeholder="E-Mail Address" name="email" required>
+                    <textarea class="message_input" type="text" placeholder="Message" name="Message" required></textarea>
+                    <input type="hidden" name="_cc" value="agastyahajela2011@gmail.com">
+                    <input type="hidden" name="_template" value="box">
+                    <input type="hidden" name="_next" value="https://www.w3schools.com/cssref/tryit.php?filename=trycss3_caret-color">
+                    <button class="form_send_btn" type="submit">SUBMIT</button>
+                </form>
+                <div class="footer_info_container">
+                    <div class="footer_links">
+                        <ul>
+                            <li><h1>Links</h1></li>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about_me.html">About Me</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <div class="footer_social_container">
+                            <h1 class="hidden_footer_social_desktop">Follow Me</h1>
+                            <div class="footer_social hidden_footer_social_desktop">
+                                <a href="https://www.instagram.com/ahrenpinto/"><img src="icons/instagram.png"></a>
+                                <a href="https://www.facebook.com/ahren.pinto/"><img src="icons/facebook.png"></a>
+                                <a href=""><img src="icons/x.png"></a>
+                                <a href=""><img src="icons/linkedin.png"></a>
+                                <a href="https://in.pinterest.com/ahrenpinto/"><img src="icons/pinterest.png"></a>
+                                <a href=""><img src="icons/youtube.png"></a>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="footer_info">
+                        <div class="footer_social_container hidden_footer_social_phone">
+                            <h1>Follow Me</h1>
+                            <div class="footer_social">
+                                <a href="https://www.instagram.com/ahrenpinto/"><img src="icons/instagram.png"></a>
+                                <a href="https://www.facebook.com/ahren.pinto/"><img src="icons/facebook.png"></a>
+                                <a href=""><img src="icons/x.png"></a>
+                                <a href=""><img src="icons/linkedin.png"></a>
+                                <a href="https://in.pinterest.com/ahrenpinto/"><img src="icons/pinterest.png"></a>
+                                <a href=""><img src="icons/youtube.png"></a>
+                            </div>
+                        </div>
+                        <div class="footer_contact_container">
+                            <h1>Call Me</h1>
+                            <div class="footer_contact">
+                                <a href="tel:+919511706448">
+                                    <img src="icons/call.png">
+                                    <p>+919511706448</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="footer_mail_container">
+                            <h1>E-Mail Me</h1>
+                            <div class="footer_mail">
+                               <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=CllgCJZbhvCQVPCjRzSbBSWXqlMPVLQdGnRzVmcMgpztCkhVvjTfrvSKsHzfsRNPsFnQHRwCdBV">
+                                   <img src="icons/mail.png">
+                                   <p>ahrenpinto128@gmail.com</p>
+                               </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

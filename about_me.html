@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Me</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <div class="copyright_alert" id="copyright_alert">
+            <img src="icons/copyright.png" alt="">
+            <p>Copyright Ahren Pinto Photography</p>
+        </div>
+        <header>
+            <nav>
+                <ul>
+                    <li class="logo" id="logo"><a href="index.html">Ahren Pinto</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a class="highlight" href="about_me.html">About Me</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="menu-btn" id="menu-btn">
+                        <a href="#"><img onclick="menu_open()" src="icons/menu.png" alt="menu"></a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <div class="side-menu-container" id="side-menu-container">
+            <ul class="side-menu" id="side-menu">
+                <li onclick="menu_close()" class="close-btn">
+                    <a href="#"><img src="icons/close.png" alt="close"></a>
+                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="highlight" href="about_me.html">About Me</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <section class="about_me_banner_section">
+            <div class="about-me-banner-container">
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_1.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_2.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_3.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_4.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_5.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_6.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_7.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_8.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_1.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_2.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_3.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_4.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_5.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_6.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_7.jpg"></div>
+                <div class="about_me_banner_img"><img src="photos/about_me_banner_img_8.jpg"></div>
+            </div>
+            <div class="about_me_title_container">
+                <div class="about_me_banner_content">
+                    <h1>About Me</h1>
+                    <h1>Ahren Pinto Wildlife Photographer</h1>
+                </div>
+                <div class="about_me_main_banner_img">
+                    <img src="photos/bgremoved_photographer.png">
+                </div>
+            </div>
+        </section>
+        <section class="about_me_section">
+            <div class="home_about_me_section_img">
+                <div></div>
+                <img src="photos/bgremoved_photographer2.png">
+            </div>
+            <div class="home_about_me_section_content">
+                <div>
+                    <h1>About</h1>
+                    <h1>Ahren Pinto</h1>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt, doloribus quo aut ex tenetur fugit, libero magnam dicta velit dolor aperiam laborum praesentium quam minus pariatur! Maiores, sed nesciunt. Cupiditate.
+                Corrupti quam, ut sit volupt Sunt at dolores culpa sequi magni odio reiciendis quo in laborum.</p>
+                <button onclick="open_about_me()">KNOW MORE</button>
+            </div>
+        </section>
+        
+        <footer>
+            <div class="footer_bg">
+                <div class="footer_bg_img"><img src="photos/footer_img_1.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_2.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_3.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_4.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_1.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_2.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_3.jpg"></div>
+                <div class="footer_bg_img"><img src="photos/footer_img_4.jpg"></div>
+            </div>
+            <div class="footer_overlay"></div>
+            <div class="footer_container">
+                <div class="footer_logo_container">
+                    <div class="footer_logo">
+                        <h1>Ahren Pinto</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut facere non cum, pariatur soluta eius dolores laboriosam at suscipit!</p>
+                    </div>
+                </div>
+                <div class="footer_info">
+                    <div class="footer_social_container">
+                        <h1>Follow Me</h1>
+                        <div class="footer_social">
+                            <a href="https://www.instagram.com/ahrenpinto/"><img src="icons/instagram.png"></a>
+                            <a href="https://www.facebook.com/ahren.pinto/"><img src="icons/facebook.png"></a>
+                            <a href=""><img src="icons/x.png"></a>
+                            <a href=""><img src="icons/linkedin.png"></a>
+                            <a href="https://in.pinterest.com/ahrenpinto/"><img src="icons/pinterest.png"></a>
+                            <a href=""><img src="icons/youtube.png"></a>
+                        </div>
+                    </div>
+                    <div class="footer_contact_container">
+                        <h1>Call Me</h1>
+                        <div class="footer_contact">
+                            <a href="tel:+919511706448">
+                                <img src="icons/call.png">
+                                <p>+91-9511706448</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer_mail_container">
+                        <h1>E-Mail Me</h1>
+                        <div class="footer_mail">
+                           <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=CllgCJZbhvCQVPCjRzSbBSWXqlMPVLQdGnRzVmcMgpztCkhVvjTfrvSKsHzfsRNPsFnQHRwCdBV">
+                               <img src="icons/mail.png">
+                               <p>ahrenpinto128@gmail.com</p>
+                           </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_links">
+                    <ul>
+                        <li><h1>Links</h1></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about_me.html">About Me</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
